@@ -3,8 +3,8 @@
   "version": 1,
   "periods": {
     "15": {
-      "bar_count": 726,
-      "source_end": "2026-12-03 11:00:00",
+      "bar_count": 720,
+      "source_end": "2026-12-01 15:00:00",
       "zones": [
         {
           "id": 0,
@@ -367,8 +367,8 @@
           "score_raw": 0.0,
           "score_factor": 0.0,
           "score_applied": 0.0,
-          "formation_score_factor": 1.925636598704297,
-          "formation_score_applied": -0.3876834745179021
+          "formation_score_factor": 1.78438446184173,
+          "formation_score_applied": -0.35924554430884537
         },
         {
           "id": 9,
@@ -507,8 +507,8 @@
           "score_raw": 0.0,
           "score_factor": 0.0,
           "score_applied": 0.0,
-          "formation_score_factor": 1.7374383180149102,
-          "formation_score_applied": -0.49753915470426774
+          "formation_score_factor": 1.5947699077127575,
+          "formation_score_applied": -0.4566841099359242
         },
         {
           "id": 12,
@@ -700,10 +700,10 @@
           "formation_score": 0.238636363636363,
           "formation_bar": 247,
           "score_raw": -2.1253,
-          "score_factor": 1.3269643369839565,
-          "score_applied": -2.820197305392003,
-          "formation_score_factor": 2.0215478681022963,
-          "formation_score_applied": 0.48241483216077397
+          "score_factor": 1.2188699479228984,
+          "score_applied": -2.5904643003205363,
+          "formation_score_factor": 1.7988551478506072,
+          "formation_score_applied": 0.42927225119162105
         },
         {
           "id": 16,
@@ -2166,46 +2166,12 @@
           "score_applied": 0.0,
           "formation_score_factor": 0.0,
           "formation_score_applied": 0.0
-        },
-        {
-          "id": 49,
-          "start": 720,
-          "end": 725,
-          "start_time": "2026-12-03T09:45:00.000",
-          "end_time": "2026-12-03T11:00:00.000",
-          "signal_bar": 722,
-          "signal_time": "2026-12-03T10:15:00.000",
-          "state": "active",
-          "direction": 0,
-          "center": 19.10166666666667,
-          "low": 18.92,
-          "high": 19.3,
-          "close_values": [
-            18.92,
-            19.06,
-            19.12,
-            19.07,
-            19.14,
-            19.3
-          ],
-          "low_price": 18.82,
-          "high_price": 19.41,
-          "attempts": [],
-          "breakout": null,
-          "event_score": 0.0,
-          "formation_score": 0.26610486891385754,
-          "formation_bar": 724,
-          "score_raw": 0.0,
-          "score_factor": 0.0,
-          "score_applied": 0.0,
-          "formation_score_factor": 2.4616874414304273,
-          "formation_score_applied": 0.6550670139087332
         }
       ]
     },
     "30": {
-      "bar_count": 355,
-      "source_end": "2026-12-03 11:00:00",
+      "bar_count": 352,
+      "source_end": "2026-12-01 15:00:00",
       "zones": [
         {
           "id": 0,
@@ -2282,7 +2248,7 @@
           "score_raw": 0.0,
           "score_factor": 0.0,
           "score_applied": 0.0,
-          "formation_score_factor": 3.41472712123869,
+          "formation_score_factor": 3.482460776826503,
           "formation_score_applied": 0.75
         },
         {
@@ -2987,8 +2953,8 @@
       ]
     },
     "05": {
-      "bar_count": 2129,
-      "source_end": "2026-12-03 10:55:00",
+      "bar_count": 2112,
+      "source_end": "2026-12-01 15:00:00",
       "zones": [
         {
           "id": 0,
@@ -10150,100 +10116,6 @@
           "score_applied": 0.0,
           "formation_score_factor": 0.0,
           "formation_score_applied": 0.0
-        },
-        {
-          "id": 168,
-          "start": 2113,
-          "end": 2118,
-          "start_time": "2026-12-03T09:40:00.000",
-          "end_time": "2026-12-03T10:05:00.000",
-          "signal_bar": 2115,
-          "signal_time": "2026-12-03T09:50:00.000",
-          "state": "expired",
-          "direction": 0,
-          "center": 19.013333333333332,
-          "low": 18.92,
-          "high": 19.11,
-          "close_values": [
-            18.99,
-            18.92,
-            18.96,
-            19.04,
-            19.06,
-            19.11
-          ],
-          "low_price": 18.82,
-          "high_price": 19.14,
-          "attempts": [
-            {
-              "bar": 2119,
-              "time": "2026-12-03T10:10:00.000",
-              "direction": 1,
-              "penetration_u": 0.298,
-              "volume_ratio": 0.6563,
-              "close_outside": true,
-              "outcome": "failed",
-              "strength": 0.1955,
-              "r": -0.1955
-            }
-          ],
-          "breakout": null,
-          "event_score": 0.0,
-          "formation_score": 0.2566666666666673,
-          "formation_bar": 2117,
-          "score_raw": 0.0,
-          "score_factor": 0.0,
-          "score_applied": 0.0,
-          "formation_score_factor": 3.0119267083851065,
-          "formation_score_applied": 0.75
-        },
-        {
-          "id": 169,
-          "start": 2119,
-          "end": 2126,
-          "start_time": "2026-12-03T10:10:00.000",
-          "end_time": "2026-12-03T10:45:00.000",
-          "signal_bar": 2121,
-          "signal_time": "2026-12-03T10:20:00.000",
-          "state": "expired",
-          "direction": 0,
-          "center": 19.11125,
-          "low": 19.0,
-          "high": 19.17,
-          "close_values": [
-            19.17,
-            19.12,
-            19.14,
-            19.0,
-            19.07,
-            19.09,
-            19.16,
-            19.14
-          ],
-          "low_price": 18.97,
-          "high_price": 19.25,
-          "attempts": [
-            {
-              "bar": 2126,
-              "time": "2026-12-03T10:45:00.000",
-              "direction": 1,
-              "penetration_u": 0.2955,
-              "volume_ratio": 0.3059,
-              "close_outside": false,
-              "outcome": "failed",
-              "strength": 0.0904,
-              "r": -0.0904
-            }
-          ],
-          "breakout": null,
-          "event_score": 0.0,
-          "formation_score": 0.23709677419354844,
-          "formation_bar": 2123,
-          "score_raw": 0.0,
-          "score_factor": 0.0,
-          "score_applied": 0.0,
-          "formation_score_factor": 1.8981452406324544,
-          "formation_score_applied": 0.4500441135047917
         }
       ]
     },
@@ -13746,5 +13618,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-03T10:51:46+08:00"
+  "updated_at": "2026-12-03T12:03:10+08:00"
 }
