@@ -9,10 +9,10 @@
       "created_at": "2026-12-01T19:04:19+08:00",
       "updated_at": "2026-12-03T08:56:43+08:00",
       "common": {
-        "vol_base_span_minutes": 1440,
-        "vol_base_min_samples": 5,
+        "vr_span_minutes": 480,
         "rr_span_minutes": 480,
-        "vr_span_minutes": 480
+        "vol_base_span_minutes": 1440,
+        "vol_base_min_samples": 5
       },
       "profiles": {
         "01": {
@@ -149,6 +149,7 @@
           "sig_early_entry_au": 0.5,
           "sig_early_exit_au": 0.5,
           "pregnancy_body_u": 1,
+          "pregnancy_amp_u": 2.0,
           "pregnancy_children": 3,
           "pregnancy_breakout_w": 1.5,
           "early_slow_bars": 5,
@@ -288,6 +289,7 @@
           "sig_early_entry_au": 0.5,
           "sig_early_exit_au": 0.5,
           "pregnancy_body_u": 1,
+          "pregnancy_amp_u": 2.0,
           "pregnancy_children": 3,
           "pregnancy_breakout_w": 1.5,
           "early_slow_bars": 5,
@@ -427,6 +429,7 @@
           "sig_early_entry_au": 0.5,
           "sig_early_exit_au": 0.5,
           "pregnancy_body_u": 1,
+          "pregnancy_amp_u": 2.0,
           "pregnancy_children": 10,
           "pregnancy_breakout_w": 1.5,
           "early_slow_bars": 5,
@@ -566,6 +569,7 @@
           "sig_early_entry_au": 0.5,
           "sig_early_exit_au": 0.5,
           "pregnancy_body_u": 1,
+          "pregnancy_amp_u": 2.0,
           "pregnancy_children": 3,
           "pregnancy_breakout_w": 1.5,
           "early_slow_bars": 5,
