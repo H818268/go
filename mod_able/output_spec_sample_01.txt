@@ -1,0 +1,9 @@
+NEW    mod_able/sample.py
+FAIL   mod_able/tests/test_sample.py  (file already exists (use SEARCH / FUNC / ADD / APPEND, or DELETE then NEW))
+EDIT   mod_able/sample.py
+ADD    mod_able/sample.py::greet
+FUNC   mod_able/sample.py::farewell
+ok 4 / fail 1 (nothing written)
+4 good block(s) are kept as pending. Send ONLY the corrected FAIL block(s) as spec_sample_02.patch,
+and make the first line of that patch:  @resume: 01
+
